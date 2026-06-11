@@ -1,0 +1,4 @@
+name: DonkeyDupPlugin
+version: '${version}'
+main: donkey.dup.DonkeyDupPlugin
+api-version: '1.21'
